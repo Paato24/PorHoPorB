@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burguerking Tablet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app" class="app hidden">
+        <section class="panel">
+            <header class="panel-header">
+                <div class="header-text">
+                    <h1 id="panel-title">Burguerking</h1>
+                    <p id="panel-subtitle">Sistema interno</p>
+                </div>
+
+                <div class="header-actions">
+                    <button id="refresh-btn" type="button" class="btn secondary hidden">Actualizar</button>
+                    <button id="close-btn" type="button" class="btn danger">Cerrar</button>
+                </div>
+            </header>
+
+            <main id="content" class="content"></main>
+        </section>
+
+        <div id="toast" class="toast hidden"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
